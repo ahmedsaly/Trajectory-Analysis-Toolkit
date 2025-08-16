@@ -1,6 +1,7 @@
 # Trajectory Analysis Toolkit
 
 A Python-based framework for **trajectory visualization, preprocessing, similarity analysis, and spatial querying**.  
+
 This project demonstrates how to handle large collections of movement data by combining classical algorithms, efficient spatial indexing, and meaningful visualizations.
 
 ---
@@ -13,7 +14,8 @@ This project demonstrates how to handle large collections of movement data by co
 - Useful for visually inspecting movement patterns over time.
 
 Example:  
-![Trajectory Animation](docs/trajectory_animation.gif)
+![trajectories](https://github.com/user-attachments/assets/e3802ae2-f3a4-4e7c-b70b-5d42755c881d)
+
 
 ---
 
@@ -33,7 +35,7 @@ Maintains a window of consecutive points and extends it while the maximum deviat
 - Cons: May be sensitive to noise.
 
 Example comparison:  
-![Data Reduction](docs/data_reduction.png)
+<img width="1440" height="792" alt="reduction" src="https://github.com/user-attachments/assets/0d3876c1-7481-4b56-aeb9-c8a55fa5614b" />
 
 ---
 
@@ -68,7 +70,7 @@ Find all trajectories that intersect a **circular query region**:
 - **Without R-Tree** → full scan of all points (for benchmarking).  
 
 Example:  
-![Query Example](docs/query_result.png)
+<img width="1440" height="792" alt="query" src="https://github.com/user-attachments/assets/9784c15f-31c3-4ddf-9aa0-e36b8aedb097" />
 
 ---
 
@@ -164,9 +166,3 @@ This will:
 * Nouran Armanazi
 
 ---
-
-## 📜 License
-
-This project is released under the MIT License.
-
-```
